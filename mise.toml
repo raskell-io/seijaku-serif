@@ -1,0 +1,18 @@
+[tools]
+python = "3.12"
+
+[tasks.setup]
+description = "Create the virtual environment with fontTools"
+run = "python -m venv .venv && .venv/bin/pip install -q -r requirements.txt"
+
+[tasks.build]
+description = "Build the fonts and the web subsets from the upstream sources"
+run = ".venv/bin/python -I scripts/build.py"
+
+[tasks.check]
+description = "Check coverage, names, and that each added letter has an outline"
+run = ".venv/bin/python -I scripts/check.py"
+
+[tasks.proof]
+description = "Render proofs of the added letters and the Japanese romanisations to proofs/"
+run = ".venv/bin/python -I scripts/proof.py"

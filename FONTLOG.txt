@@ -1,0 +1,49 @@
+FONTLOG for Seijaku Serif
+=========================
+
+This file records how Seijaku Serif differs from the font it comes from, as the SIL Open Font License asks of a
+modified version.
+
+
+Basic information
+-----------------
+
+Seijaku Serif is Computer Modern for the web, as the italic of quoted words, foreign words, and titles in running
+text, and as an upright for mathematics. It is CMU Serif 0.7.0 (Computer Modern Unicode, by Andrey V. Panov, from
+Donald E. Knuth's Computer Modern and the fonts that extended it), renamed, with letters added to the italic that the
+roman already had. It is made for the seijaku theme (https://github.com/raskell-io/seijaku) and raskell.io, and is
+free for anyone under the OFL.
+
+The CMU licence reserves the name "Computer Modern Unicode fonts", so this modified version carries a name of its
+own. The upstream copyright notices are kept in OFL.txt and in the fonts.
+
+
+ChangeLog
+---------
+
+13 December 2026 (0.1.0)
+
+- Renamed the family to Seijaku Serif (Regular and Italic), with new name tables, a new CFF font name, and
+  version 0.1.0.
+- Added 35 letters to the italic, composed from the italic's own letters and accents:
+  - Latin Extended-A letters the roman had and the italic lacked: Ģ ģ Ķ ķ Ļ ļ Ņ ņ Ŗ ŗ (comma below; ģ with a turned
+    comma above), Į į Ų ų (ogonek), Ħ ħ Ŧ ŧ (bar), Ŀ ŀ (middle dot), ŉ.
+  - Pinyin ü with tones: Ǖ ǖ Ǘ ǘ Ǚ ǚ Ǜ ǜ, the tone stacked above the dieresis.
+  - O with ogonek, and with ogonek and macron: Ǫ ǫ Ǭ ǭ.
+  - The half rings ʾ ʿ of transliteration, from the roman's outlines, leant to the italic angle and raised to the
+    height of the apostrophe. CMU draws them on the baseline, where they read as commas.
+- Accents are placed where the font's mark-to-base anchors attach them, so they follow the italic's slant.
+- Web subsets (WOFF2, unhinted) of Basic Latin, Latin-1, Latin Extended-A, the pinyin and transliteration letters of
+  Latin Extended-B, combining diacritical marks, Latin Extended Additional, and typographic punctuation.
+
+Known gaps: the italic still lacks ĸ (kra) and about forty phonetic combining marks that the roman has.
+
+
+Acknowledgements
+----------------
+
+Donald E. Knuth (Computer Modern); Jörg Knappen and Norbert Schwarz (EC fonts); A. Khodulev, O. Lapko,
+A. Berdnikov, V. Volovich (LH fonts); Claudio Beccari (CB Greek fonts); FUKUI Rei (TIPA fonts); Han The Thanh
+(Vietnamese fonts); Walter Schmidt (CM Bright fonts); Andrey V. Panov (CMU, 2003 to 2009).
+
+Seijaku Serif 0.1.0: Raffael Schneider, 2026.
