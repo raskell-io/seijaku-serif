@@ -1,4 +1,8 @@
-# Seijaku Serif
+<p align="center">
+  <a href="https://raskell.io">
+    <img src=".github/assets/banner.png" alt="Seijaku Serif, a typeface: Computer Modern for the web." width="100%">
+  </a>
+</p>
 
 Computer Modern for the web, with the letters quoted words need.
 
